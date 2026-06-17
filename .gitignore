@@ -41,5 +41,3 @@ yarn-error.*
 # TypeScript
 *.tsbuildinfo
 
-# ML artifacts
-*.pkl
