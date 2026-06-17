@@ -1,0 +1,46 @@
+task,energy_level,duration_level,mental_load_level
+Take out the trash,Low,Short,Low
+Write the research paper,Low,Long,High
+Water the plants,Low,Medium,Low
+Organize files,Low,Medium,Medium
+Prepare presentation,Low,Medium,High
+Respond to emails,Low,Short,Medium
+Fold laundry,Low,Short,Low
+Study for math test,Low,Long,High
+Fix app bugs,Low,Long,High
+Schedule appointment,Low,Short,Low
+Go for a jog,High,Medium,Low
+Meditate,Low,Short,Low
+Plan monthly budget,Low,Medium,High
+Clean the bathroom,Medium,Medium,Low
+Cook dinner,Medium,Medium,Medium
+Read a novel,Low,Long,Medium
+Edit a video project,Medium,Long,High
+Write a poem,Low,Short,High
+Prepare grocery list,Low,Short,Low
+Run 3 miles,High,Medium,Low
+Debug JavaScript code,Low,Long,High
+Paint a wall,High,Long,Low
+Sort old photos,Low,Medium,Medium
+Create resume,Low,Medium,High
+Update software,Low,Short,Low
+Practice piano,Medium,Long,Medium
+Do yoga,Medium,Medium,Low
+Research college programs,Low,Long,High
+Call customer support,Low,Medium,Medium
+Backup laptop files,Low,Short,Low
+Plan a trip,Low,Long,High
+Go to the gym,High,Long,Low
+Answer emails,Low,Medium,Medium
+Prepare weekly schedule,Low,Medium,High
+Call a friend,Low,Short,Medium
+Design a logo,Low,Long,High
+Set up printer,Low,Short,Medium
+Brainstorm project ideas,Low,Medium,High
+Do household chores,Medium,Long,Low
+Research recipes,Low,Medium,Medium
+Plan a trip for summer,Low,Medium,High
+Go gym,High,Long,Low
+Workout at the gym,High,Long,Low
+Meditate,Low,Medium,Medium
+Do Meditation,Low,Medium,Medium
